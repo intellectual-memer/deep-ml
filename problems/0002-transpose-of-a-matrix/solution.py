@@ -11,5 +11,6 @@ def transpose_matrix(a: list[list[int|float]]) -> list[list[int|float]]:
     """
     # Your code here
     a_T = np.array(a)
-    return np.transpose(a_T)
+    #return np.transpose(a_T)
+    return a_T.T
     pass
